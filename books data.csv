@@ -1,0 +1,1001 @@
+"book_id","book_name","publication_year","book_code","publisher","members_id"
+1,"The Silent Patient",2019,"TSPT001","Celadon Books",635
+2,"Where the Crawdads Sing",2018,"WCSG002","G.P. Putnam's Sons",982
+3,"The Midnight Library",2020,"TMLY003","Viking Press",411
+4,"Project Hail Mary",2021,"PHMY004","Ballantine Books",178
+5,"The Vanishing Half",2020,"TVHF005","Riverhead Books",750
+6,"A Gentleman in Moscow",2016,"AGIM006","Viking Press",209
+7,"Educated: A Memoir",2018,"EAMR007","Random House",844
+8,"Circe",2018,"CIRC008","Little, Brown and Company",562
+9,"The Goldfinch",2013,"TGFC009","Little, Brown and Company",330
+10,"Gone Girl",2012,"GOGI010","Crown Publishing Group",101
+11,"The Lincoln Highway",2021,"TLHW011","Viking Press",991
+12,"Klara and the Sun",2021,"KAST012","Faber and Faber",714
+13,"The Four Winds",2021,"TFWD013","St. Martin's Press",523
+14,"Deacon King Kong",2020,"DKKG014","Riverhead Books",288
+15,"Normal People",2018,"NPPL015","Faber and Faber",96
+16,"Becoming",2018,"BECM016","Crown Publishing Group",612
+17,"Sapiens: A Brief History",2014,"SABH017","Harper",477
+18,"The Testaments",2019,"TTST018","Nan A. Talese",145
+19,"Little Fires Everywhere",2017,"LFWE019","Penguin Press",703
+20,"The Martian",2011,"TMART020","Crown Publishing Group",890
+21,"Dune",1965,"DUNE021","Chilton Books",222
+22,"A Promised Land",2020,"APLD022","Crown Publishing Group",501
+23,"The Da Vinci Code",2003,"TVCC023","Doubleday",317
+24,"The Girl with the Dragon Tattoo",2005,"TGDTT024","Norstedts Förlag",789
+25,"Pachinko",2017,"PACH025","Grand Central Publishing",123
+26,"Where the Forest Meets the Stars",2019,"WFMS026","Lake Union Publishing",456
+27,"Untamed",2020,"UNTM027","Dial Press",789
+28,"The Guest List",2020,"TGLT028","William Morrow",105
+29,"Hamnet",2020,"HMNT029","Knopf",921
+30,"Mexican Gothic",2020,"MGOT030","Del Rey Books",344
+31,"The Duke and I",2000,"TDAI031","Avon Books",678
+32,"The Happiest Man on Earth",2020,"THME032","HarperCollins",812
+33,"The Paris Library",2020,"TPLB033","Atria Books",50
+34,"Atomic Habits",2018,"ATHB034","Avery Publishing",234
+35,"The Seven Husbands of Evelyn Hugo",2017,"T7HEH035","Atria Books",999
+36,"Daisy Jones & The Six",2019,"DJTS036","Ballantine Books",147
+37,"Verity",2018,"VRT037","Grand Central Publishing",654
+38,"The Love Hypothesis",2021,"TLHP038","Berkley Books",876
+39,"Red, White & Royal Blue",2019,"RWRB039","St. Martin's Griffin",432
+40,"The Spanish Love Deception",2021,"TSLD040","Atria Books",210
+41,"It Ends with Us",2016,"IEWU041","Atria Books",70
+42,"Crying in H Mart",2021,"CIHM042","Knopf",89
+43,"The Body Keeps the Score",2014,"TBKTS043","Viking Press",321
+44,"Where'd You Go, Bernadette",2012,"WYGB044","Little, Brown and Company",543
+45,"Eleanor Oliphant Is Completely Fine",2017,"EOICF045","Viking Press",987
+46,"Big Little Lies",2014,"BLLS046","Putnam",670
+47,"The Secret History",1992,"TSH047","Alfred A. Knopf",450
+48,"Kafka on the Shore",2002,"KOTS048","Shinchosha",22
+49,"Norwegian Wood",1987,"NWW049","Kodansha",777
+50,"The Great Gatsby",1925,"TGGB050","Scribner",111
+51,"To Kill a Mockingbird",1960,"TKAMB051","J. B. Lippincott & Co.",350
+52,"1984",1949,"1984052","Secker & Warburg",666
+53,"Pride and Prejudice",1813,"PAP053","T. Egerton",900
+54,"The Hobbit",1937,"THB054","Allen & Unwin",10
+55,"Moby Dick",1851,"MBDK055","Harper & Brothers",400
+56,"War and Peace",1869,"WAPC056","The Russian Messenger",250
+57,"The Catcher in the Rye",1951,"TCTR057","Little, Brown and Company",555
+58,"Jane Eyre",1847,"JNEYR058","Smith, Elder & Co.",888
+59,"Wuthering Heights",1847,"WTH059","Thomas Cautley Newby",99
+60,"One Hundred Years of Solitude",1967,"100YS060","Editorial Sudamericana",200
+61,"The Lord of the Rings",1954,"TLOTR061","Allen & Unwin",733
+62,"Brave New World",1932,"BNW062","Chatto & Windus",951
+63,"The Alchemist",1988,"ALCH063","HarperOne",77
+64,"The Kite Runner",2003,"TKTR064","Riverhead Books",621
+65,"A Thousand Splendid Suns",2007,"ATSS065","Riverhead Books",944
+66,"The Girl on the Train",2015,"TGOT066","Riverhead Books",15
+67,"Big Magic",2015,"BMGC067","Riverhead Books",42
+68,"Drive: The Surprising Truth",2009,"DRIVE068","Riverhead Books",811
+69,"When Breath Becomes Air",2016,"WBBA069","Random House",580
+70,"Into the Wild",1996,"ITWLD070","Anchor Books",71
+71,"The Road",2006,"TROAD071","Alfred A. Knopf",230
+72,"The Stranger",1942,"TSTR072","Alfred A. Knopf",488
+73,"Life of Pi",2001,"LOPI073","Alfred A. Knopf Canada",915
+74,"Shantaram",2003,"SHTM074","Scribe Publications",301
+75,"Cloud Atlas",2004,"CUDAT075","Random House",570
+76,"A Little Life",2015,"ALL076","Anchor Books",701
+77,"The Secret Garden",1911,"TSG077","Frederick A. Stokes Company",80
+78,"Anne of Green Gables",1908,"AOGG078","L. C. Page & Co.",300
+79,"Heidi",1880,"HEI079","F. A. Brockhaus",690
+80,"The Railway Children",1906,"TRC080","Wells Gardner, Darton and Co.",95
+81,"Matilda",1988,"MTLDA081","Jonathan Cape",644
+82,"The BFG",1982,"TBFG082","Farrar Straus Giroux",121
+83,"Charlie and the Chocolate Factory",1964,"CFCF083","Alfred A. Knopf",460
+84,"The Chronicles of Narnia",1950,"TCON084","Geoffrey Bles",799
+85,"Harry Potter and the Sorcerer's Stone",1997,"HPSS085","Bloomsbury Publishing",823
+86,"Harry Potter and the Chamber of Secrets",1998,"HPCS086","Bloomsbury Publishing",978
+87,"Harry Potter and the Prisoner of Azkaban",1999,"HPPA087","Bloomsbury Publishing",45
+88,"The Maze Runner",2009,"TMR088","Delacorte Press",199
+89,"The Hunger Games",2008,"THG089","Scholastic Corporation",33
+90,"Divergent",2011,"DVGT090","Katherine Tegen Books",600
+91,"The Fault in Our Stars",2012,"TFOIS091","Dutton Books",940
+92,"Looking for Alaska",2005,"LFA092","Dutton Books",380
+93,"Paper Towns",2008,"PTNS093","Dutton Books",520
+94,"Thirteen Reasons Why",2007,"TRW094","Razorbill",760
+95,"The Perks of Being a Wallflower",1999,"TPOBW095","Pocket Books",855
+96,"A Wrinkle in Time",1962,"AWIT096","Farrar, Straus and Giroux",160
+97,"Bridge to Terabithia",1977,"BTT097","Thomas Y. Crowell Co.",410
+98,"Holes",1998,"HOLES098","Farrar, Straus and Giroux",720
+99,"Stargirl",2000,"SGIRL099","Alfred A. Knopf",880
+100,"Speak",1999,"SPEAK100","Farrar, Straus and Giroux",30
+101,"Book Title 101: The Next Chapter",2022,"BTNC101","Greenwood Press",876
+102,"Echoes of the Past Century",2017,"EPCY102","River Bend Publishing",123
+103,"The Quantum Paradox",2023,"TQPD103","Celestial Books",501
+104,"Beneath the Scarlet Moon",2019,"BSMT104","Crimson Publishing",982
+105,"A History of Silence",2015,"HSIL105","Quiet Hour Ltd.",345
+106,"The Cartographer's Dream",2020,"TCD106","Mapmaker Books",678
+107,"Flicker of the Neon Light",2022,"FNLT107","Cityscape Editions",234
+108,"The Last Albatross",2018,"TLA108","Oceanic Texts",456
+109,"Whispers of the Old Gods",2021,"WOG109","Mythos & Co.",789
+110,"Shadows on the Horizon",2016,"SOH110","Dusk Till Dawn Press",101
+111,"The Clockwork Heart",2023,"TCH111","Timepiece Books",991
+112,"Zenith and the Void",2022,"ZAV112","Apex Publications",714
+113,"The Serpent's Coil",2019,"TSC113","Reptilian Reads",523
+114,"Crimson Tide Rising",2020,"CTRI114","Red Ink Publishers",288
+115,"The Ironclad Oath",2021,"TIO115","Steel Fortress Books",96
+116,"Gardens of the Moon",1999,"GOTM116","Tor Books",612
+117,"Deadhouse Gates",2000,"DHG117","Tor Books",477
+118,"Memories of Ice",2001,"MOI118","Tor Books",145
+119,"House of Chains",2002,"HOC119","Tor Books",703
+120,"Midnight Tides",2004,"MTI120","Tor Books",890
+121,"The Name of the Wind",2007,"TNOW121","DAW Books",222
+122,"The Wise Man's Fear",2011,"TWMF122","DAW Books",501
+123,"Storm Front",2000,"SFRO123","Roc Books",317
+124,"Fool Moon",2001,"FMOO124","Roc Books",789
+125,"Grave Peril",2001,"GPEL125","Roc Books",123
+126,"Summer Knight",2002,"SKNT126","Roc Books",456
+127,"Death Masks",2003,"DMKS127","Roc Books",789
+128,"Blood Rites",2004,"BRIT128","Roc Books",105
+129,"Dead Beat",2005,"DBET129","Roc Books",921
+130,"Proven Guilty",2006,"PGLT130","Roc Books",344
+131,"White Night",2007,"WNT131","Roc Books",678
+132,"Small Favor",2008,"SFVR132","Roc Books",812
+133,"Turn Coat",2009,"TCOT133","Roc Books",50
+134,"Changes",2010,"CHNG134","Roc Books",234
+135,"Ghost Story",2011,"GSTY135","Roc Books",999
+136,"Cold Days",2012,"CDYS136","Roc Books",147
+137,"Skin Game",2014,"SKGM137","Roc Books",654
+138,"Peace Talks",2020,"PTLK138","Ace Books",876
+139,"Battle Ground",2020,"BGRD139","Ace Books",432
+140,"The Blade Itself",2006,"TBI140","Gollancz",210
+141,"Before They Are Hanged",2007,"BTAH141","Gollancz",70
+142,"Last Argument of Kings",2008,"LAOK142","Gollancz",89
+143,"The Witches of Eastwick",1984,"TWE143","Alfred A. Knopf",321
+144,"A Prayer for Owen Meany",1989,"APFOM144","William Morrow",543
+145,"The World According to Garp",1978,"TWATG145","E. P. Dutton",987
+146,"Hotel New Hampshire",1981,"HNH146","E. P. Dutton",670
+147,"A Widow for One Year",1998,"AWFOY147","Random House",450
+148,"The Fourth Hand",2001,"TFH148","Random House",22
+149,"Until I Find You",2005,"UIFY149","Random House",777
+150,"In One Person",2012,"IOP150","Simon & Schuster",111
+151,"Avenue of Mysteries",2015,"AOM151","Simon & Schuster",350
+152,"The Midnight Meat Train",1984,"TMMT152","Sphere Books",666
+153,"The Hellbound Heart",1986,"THH153","Dark Harvest",900
+154,"Weaveworld",1987,"WVW154","Poseidon Press",10
+155,"Imajica",1991,"IMJ155","HarperCollins",400
+156,"Sacrament",1996,"SACR156","HarperCollins",250
+157,"Galilee",1998,"GALI157","HarperCollins",555
+158,"Coldheart Canyon",2001,"CCAN158","HarperCollins",888
+159,"Abarat",2002,"ABAR159","Joanna Cotler Books",99
+160,"The Thief of Always",1992,"TTOA160","HarperCollins",200
+161,"The Scarlet Gospels",2015,"TSGOS161","St. Martin's Press",733
+162,"The Damnation Game",1985,"TDG162","Weidenfeld & Nicolson",951
+163,"Cabal",1988,"CABAL163","Simon & Schuster",77
+164,"The Books of Blood",1984,"TBOB164","Sphere Books",621
+165,"Shadow Show",2012,"SSHW165","Gallery Books",944
+166,"The Regulators",1996,"TREG166","Dutton",15
+167,"Desperation",1996,"DESP167","Viking Press",42
+168,"Blaze",2007,"BLAZ168","Scribner",811
+169,"The Green Mile",1996,"TGM169","Scribner",580
+170,"Bag of Bones",1998,"BOB170","Scribner",71
+171,"From a Buick 8",2002,"FAB8171","Scribner",230
+172,"The Colorado Kid",2005,"TCK172","Hard Case Crime",488
+173,"Lisey's Story",2006,"LSTY173","Scribner",915
+174,"Duma Key",2008,"DKY174","Scribner",301
+175,"Under the Dome",2009,"UTD175","Scribner",570
+176,"11/22/63",2011,"EET6176","Scribner",701
+177,"Joyland",2013,"JYLND177","Hard Case Crime",80
+178,"Doctor Sleep",2013,"DSLP178","Scribner",300
+179,"Mr. Mercedes",2014,"MMRCD179","Scribner",690
+180,"Revival",2014,"RVL180","Scribner",95
+181,"Finders Keepers",2015,"FKPR181","Scribner",644
+182,"End of Watch",2016,"EOW182","Scribner",121
+183,"Sleeping Beauties",2017,"SLB183","Scribner",460
+184,"The Outsider",2018,"TOS184","Scribner",799
+185,"If It Bleeds",2020,"IIB185","Scribner",823
+186,"Later",2021,"LATR186","Hard Case Crime",978
+187,"Billy Summers",2021,"BSUM187","Scribner",45
+188,"Fairy Tale",2022,"FTALE188","Scribner",199
+189,"Holly",2023,"HLLY189","Scribner",33
+190,"The Last Wish",1993,"TLW190","SuperNOWA",600
+191,"Sword of Destiny",1992,"SOD191","SuperNOWA",940
+192,"Blood of Elves",1994,"BOE192","SuperNOWA",380
+193,"Time of Contempt",1995,"TOC193","SuperNOWA",520
+194,"Baptism of Fire",1996,"BOF194","SuperNOWA",760
+195,"The Tower of the Swallow",1997,"TTOTS195","SuperNOWA",855
+196,"The Lady of the Lake",1999,"TLOF196","SuperNOWA",160
+197,"Season of Storms",2013,"SOS197","SuperNOWA",410
+198,"The Hitchhiker's Guide to the Galaxy",1979,"THGTTG198","Pan Books",720
+199,"The Restaurant at the End of the Universe",1980,"TRAOTE199","Pan Books",880
+200,"Life, the Universe and Everything",1982,"LTUAE200","Pan Books",30
+201,"So Long, and Thanks for All the Fish",1984,"SLATAFTF201","Pan Books",123
+202,"Mostly Harmless",1992,"MH202","William Heinemann",501
+203,"And Another Thing...",2009,"AAT203","Hyperion Books",982
+204,"The Salmon of Doubt",2002,"TSOD204","Macmillan",411
+205,"Dirk Gently's Holistic Detective Agency",1987,"DGHD205","Simon & Schuster",178
+206,"The Long Dark Tea-Time of the Soul",1988,"TLDTTS206","Simon & Schuster",750
+207,"The Meaning of Liff",1983,"TMLIFF207","Pan Books",209
+208,"The Ultimate Hitchhiker's Guide",1996,"TUHG208","Wings Books",844
+209,"Last Chance to See",1990,"LCTS209","Harmony Books",562
+210,"Starship Titanic",1997,"ST210","HarperCollins",330
+211,"Jingo",1997,"JING211","Victor Gollancz Ltd",101
+212,"The Fifth Elephant",1999,"TFE212","Victor Gollancz Ltd",991
+213,"The Truth",2000,"TTRH213","Victor Gollancz Ltd",714
+214,"Thief of Time",2001,"TFTM214","Victor Gollancz Ltd",523
+215,"The Last Hero",2001,"TLH215","Victor Gollancz Ltd",288
+216,"Night Watch",2002,"NWTCH216","Doubleday",96
+217,"The Wee Free Men",2003,"TWFM217","Doubleday",612
+218,"Going Postal",2004,"GP218","Doubleday",477
+219,"Thud!",2005,"THUD219","Doubleday",145
+220,"Wintersmith",2006,"WNSM220","Doubleday",703
+221,"Making Money",2007,"MMNY221","Doubleday",890
+222,"Unseen Academicals",2009,"UA222","Doubleday",222
+223,"I Shall Wear Midnight",2010,"ISWM223","Doubleday",501
+224,"Snuff",2011,"SNUF224","Doubleday",317
+225,"Raising Steam",2013,"RSM225","Doubleday",789
+226,"The Long Earth",2012,"TLE226","Doubleday",123
+227,"The Long War",2013,"TLW227","Doubleday",456
+228,"The Long Mars",2014,"TLM228","Doubleday",789
+229,"The Long Utopia",2015,"TLU229","Doubleday",105
+230,"The Long Cosmos",2016,"TLC230","Doubleday",921
+231,"Dodger",2012,"DODG231","Doubleday",344
+232,"Jack Harkaway's Schooldays",1871,"JHS232","Edwin J. Brett",678
+233,"The Diamond Hunters",1971,"TDH233","Simon & Schuster",812
+234,"Gold Mine",1970,"GMINE234","Simon & Schuster",50
+235,"The Sunbird",1972,"TSB235","Simon & Schuster",234
+236,"When the Lion Feeds",1964,"WTLF236","William Heinemann",999
+237,"Eagle in the Sky",1974,"EITS237","William Heinemann",147
+238,"The Eye of the Tiger",1975,"TEOTT238","William Heinemann",654
+239,"Cry Wolf",1976,"CWLF239","William Heinemann",876
+240,"A Sparrow Falls",1977,"ASF240","William Heinemann",432
+241,"Hungry as the Sea",1978,"HATS241","William Heinemann",210
+242,"Wild Justice",1979,"WJUS242","William Heinemann",70
+243,"Flight of the Falcon",1980,"FOTF243","William Heinemann",89
+244,"The Delta Decision",1981,"TDD244","William Heinemann",321
+245,"Shattered",1982,"SHTD245","William Heinemann",543
+246,"The Leopard Hunts in Darkness",1984,"TLHID246","William Heinemann",987
+247,"The Burning Shore",1985,"TBS247","William Heinemann",670
+248,"Power of the Sword",1986,"POTS248","William Heinemann",450
+249,"Rage",1987,"RAGE249","William Heinemann",22
+250,"A Time to Die",1989,"ATTD250","William Heinemann",777
+251,"The Dark Side of the Sun",1969,"TDSOTS251","William Heinemann",111
+252,"Shout at the Devil",1975,"SATD252","William Heinemann",350
+253,"Warlock",2001,"WARL253","Macmillan",666
+254,"The Quest",2007,"TQEST254","Macmillan",900
+255,"Desert God",2014,"DSRTG255","HarperCollins",10
+256,"Pharaoh",2019,"PHAR256","Zaffre",400
+257,"River God",1993,"RGOD257","Macmillan",250
+258,"The Seventh Scroll",1995,"TSS258","Macmillan",555
+259,"Birds of Prey",1997,"BOP259","Macmillan",888
+260,"Monsoon",1999,"MNSN260","Macmillan",99
+261,"Blue Horizon",2003,"BHZN261","Macmillan",200
+262,"Assegai",2009,"ASG262","Macmillan",733
+263,"Vicious",2013,"VCS263","Tor Books",951
+264,"Vengeful",2018,"VGF264","Tor Books",77
+265,"Extraordinary",2024,"EXTR265","Tor Books",621
+266,"Shadow and Bone",2012,"SABN266","Henry Holt and Company",944
+267,"Siege and Storm",2013,"SAS267","Henry Holt and Company",15
+268,"Ruin and Rising",2014,"RAR268","Henry Holt and Company",42
+269,"Six of Crows",2015,"SOC269","Henry Holt and Company",811
+270,"Crooked Kingdom",2016,"CKDM270","Henry Holt and Company",580
+271,"King of Scars",2019,"KOS271","Henry Holt and Company",71
+272,"Rule of Wolves",2021,"ROW272","Henry Holt and Company",230
+273,"Ninth House",2019,"NHSE273","Flatiron Books",488
+274,"Hell Bent",2023,"HBENT274","Flatiron Books",915
+275,"A Darker Shade of Magic",2015,"ADSM275","Tor Books",301
+276,"A Gathering of Shadows",2016,"AGOS276","Tor Books",570
+277,"A Conjuring of Light",2017,"ACOL277","Tor Books",701
+278,"The Invisible Life of Addie LaRue",2020,"TILAL278","Tor Books",80
+279,"This Is How You Lose the Time War",2019,"TIHYLTW279","Saga Press",300
+280,"Gideon the Ninth",2019,"GTN280","Tor.com",690
+281,"Harrow the Ninth",2020,"HTN281","Tor.com",95
+282,"Nona the Ninth",2022,"NTN282","Tor.com",644
+283,"Piranesi",2020,"PRNS283","Bloomsbury Publishing",121
+284,"Jonathan Strange & Mr Norrell",2004,"JSMN284","Bloomsbury Publishing",460
+285,"The Night Circus",2011,"TNC285","Doubleday",799
+286,"The Starless Sea",2019,"TSS286","Doubleday",823
+287,"Uprooted",2015,"UPR287","Del Rey Books",978
+288,"Spinning Silver",2018,"SSIL288","Del Rey Books",45
+289,"Naomi Novik's A Deadly Education",2020,"ADE289","Del Rey Books",199
+290,"The Last Graduate",2021,"TLG290","Del Rey Books",33
+291,"The Golden Enclaves",2022,"TGE291","Del Rey Books",600
+292,"Ancillary Justice",2013,"ANJ292","Orbit Books",940
+293,"Ancillary Sword",2014,"ANS293","Orbit Books",380
+294,"Ancillary Mercy",2015,"ANM294","Orbit Books",520
+295,"The Fifth Season",2015,"TFS295","Orbit Books",760
+296,"The Obelisk Gate",2016,"TOG296","Orbit Books",855
+297,"The Stone Sky",2017,"TSSKY297","Orbit Books",160
+298,"Babel, Or the Necessity of Violence",2022,"BNOV298","HarperVoyager",410
+299,"Iron Widow",2021,"IWID299","Penguin Teen",720
+300,"The Priory of the Orange Tree",2019,"TPOT300","Bloomsbury Publishing",880
+301,"A Day of Fallen Night",2023,"ADOFN301","Bloomsbury Publishing",30
+302,"She Who Became the Sun",2021,"SWBTS302","Tor Books",123
+303,"He Who Drowned the World",2023,"HWDW303","Tor Books",501
+304,"The Poppy War",2018,"TPW304","Harper Voyager",982
+305,"The Dragon Republic",2019,"TDR305","Harper Voyager",411
+306,"The Burning God",2020,"TBG306","Harper Voyager",178
+307,"Jade City",2017,"JCIT307","Orbit Books",750
+308,"Jade War",2019,"JWAR308","Orbit Books",209
+309,"Jade Legacy",2021,"JLEG309","Orbit Books",844
+310,"Black Sun",2020,"BSUN310","Gallery / Saga Press",562
+311,"Fevered Star",2022,"FSTAR311","Gallery / Saga Press",330
+312,"Star Wars: Light of the Jedi",2021,"SWLOTJ312","Del Rey",101
+313,"Daughter of the Forest",1999,"DOTF313","Tor Books",991
+314,"Son of the Shadows",2000,"SOTS314","Tor Books",714
+315,"Child of the Prophecy",2001,"COTP315","Tor Books",523
+316,"Wildwood Dancing",2007,"WDNC316","Gollancz",288
+317,"Cybele's Secret",2007,"CSCRT317","Gollancz",96
+318,"The Queen of the Tearling",2014,"TQOT318","HarperCollins",612
+319,"The Invasion of the Tearling",2015,"TIOT319","HarperCollins",477
+320,"The Fate of the Tearling",2016,"TFOT320","HarperCollins",145
+321,"Foundryside",2018,"FDS321","Tor Books",703
+322,"Trafalgar",2004,"TRLG322","HarperCollins",890
+323,"The Last Colony",2007,"TLC323","Tor Books",222
+324,"Zoe's Tale",2008,"ZTA324","Tor Books",501
+325,"The Human Division",2013,"THD325","Tor Books",317
+326,"The End of All Things",2015,"TEOAT326","Tor Books",789
+327,"The Kaiju Preservation Society",2022,"TKPS327","Tor Books",123
+328,"Starter Villain",2023,"SVT328","Tor Books",456
+329,"Fuzz: When Nature Breaks the Law",2021,"FZBTL329","Riverhead Books",789
+330,"Stiff: The Curious Lives of Human Cadavers",2003,"SCLHC330","W. W. Norton & Company",105
+331,"Gulp: Adventures on the Alimentary Canal",2013,"GAAAC331","W. W. Norton & Company",921
+332,"Grunt: The Curious Science of Humans at War",2016,"GCSHAW332","W. W. Norton & Company",344
+333,"Packing for Mars: The Curious Science of Life in the Void",2010,"PFMCSLV333","W. W. Norton & Company",678
+334,"Bonk: The Curious Coupling of Science and Sex",2008,"BCCSS334","W. W. Norton & Company",812
+335,"Spook: Science Tackles the Afterlife",2005,"SSTA335","W. W. Norton & Company",50
+336,"Miss Peregrine's Home for Peculiar Children",2011,"MPHPC336","Quirk Books",234
+337,"Hollow City",2014,"HC337","Quirk Books",999
+338,"Library of Souls",2015,"LOS338","Quirk Books",147
+339,"A Map of Days",2018,"AMOD339","Dutton Books for Young Readers",654
+340,"The Conference of the Birds",2020,"TCOTB340","Dutton Books for Young Readers",876
+341,"The Desolations of Devil's Acre",2021,"TDDA341","Dutton Books for Young Readers",432
+342,"Daughter of Smoke & Bone",2011,"DOSAB342","Little, Brown and Company",210
+343,"Days of Blood & Starlight",2012,"DOBAS343","Little, Brown and Company",70
+344,"Dreams of Gods & Monsters",2014,"DOGAM344","Little, Brown and Company",89
+345,"Strange the Dreamer",2017,"STDR345","Little, Brown and Company",321
+346,"Muse of Nightmares",2018,"MONM346","Little, Brown and Company",543
+347,"The Cruel Prince",2018,"TCP347","Little, Brown Books for Young Readers",987
+348,"The Wicked King",2019,"TWK348","Little, Brown Books for Young Readers",670
+349,"The Queen of Nothing",2019,"TQON349","Little, Brown Books for Young Readers",450
+350,"How the King of Elfhame Learned to Hate Stories",2020,"HTKOELTHS350","Little, Brown Books for Young Readers",22
+351,"The Folk of the Air: The Complete Series",2022,"TFOTACS351","Little, Brown Books for Young Readers",777
+352,"Zodiac Academy: The Awakening",2019,"ZATA352","Valentina Editions",111
+353,"Zodiac Academy: Brutal Fae",2019,"ZABF353","Valentina Editions",350
+354,"Zodiac Academy: The Reckoning",2020,"ZATR354","Valentina Editions",666
+355,"Zodiac Academy: Shadow Princess",2020,"ZASP355","Valentina Editions",900
+356,"Zodiac Academy: Cursed Fae",2021,"ZACF356","Valentina Editions",10
+357,"Zodiac Academy: Heartless Sky",2022,"ZAHS357","Valentina Editions",400
+358,"Zodiac Academy: Sorrow and Starlight",2023,"ZASS358","Valentina Editions",250
+359,"The North Remembers",2024,"TNREM359","Fantasy Press",555
+360,"A Study in Scarlet",1887,"ASSC360","Ward, Lock & Co.",888
+361,"The Sign of the Four",1890,"TSOF361","P.F. Collier & Son",99
+362,"The Hound of the Baskervilles",1902,"THOTB362","George Newnes Ltd",200
+363,"The Valley of Fear",1915,"TVOF363","George H. Doran Company",733
+364,"His Last Bow",1917,"HLB364","John Murray",951
+365,"The Case-Book of Sherlock Holmes",1927,"TCOSH365","John Murray",77
+366,"Murder on the Orient Express",1934,"MOE366","Collins Crime Club",621
+367,"The ABC Murders",1936,"TABCM367","Collins Crime Club",944
+368,"Death on the Nile",1937,"DOTN368","Collins Crime Club",15
+369,"And Then There Were None",1939,"ATTWN369","Collins Crime Club",42
+370,"The Body in the Library",1942,"TBIL370","Collins Crime Club",811
+371,"Five Little Pigs",1942,"FLP371","Collins Crime Club",580
+372,"The Moving Finger",1942,"TMF372","Collins Crime Club",71
+373,"Sparkling Cyanide",1945,"SCYD373","Collins Crime Club",230
+374,"Taken at the Flood",1948,"TATF374","Collins Crime Club",488
+375,"A Murder Is Announced",1950,"AMIA375","Collins Crime Club",915
+376,"They Came to Baghdad",1951,"TCTB376","Collins Crime Club",301
+377,"Mrs. McGinty's Dead",1952,"MMD377","Collins Crime Club",570
+378,"After the Funeral",1953,"ATF378","Collins Crime Club",701
+379,"A Pocket Full of Rye",1953,"APFOR379","Collins Crime Club",80
+380,"Destination Unknown",1954,"DU380","Collins Crime Club",300
+381,"Hickory Dickory Dock",1955,"HDD381","Collins Crime Club",690
+382,"Dead Man's Folly",1956,"DMF382","Collins Crime Club",95
+383,"4.50 from Paddington",1957,"FFP383","Collins Crime Club",644
+384,"Ordeal by Innocence",1958,"OBI384","Collins Crime Club",121
+385,"Cat Among the Pigeons",1959,"CATP385","Collins Crime Club",460
+386,"The Pale Horse",1961,"TPH386","Collins Crime Club",799
+387,"The Mirror Crack'd from Side to Side",1962,"TMCFSTS387","Collins Crime Club",823
+388,"The Clocks",1963,"TCKS388","Collins Crime Club",978
+389,"A Caribbean Mystery",1964,"ACM389","Collins Crime Club",45
+390,"At Bertram's Hotel",1965,"ABH390","Collins Crime Club",199
+391,"Third Girl",1966,"TGIRL391","Collins Crime Club",33
+392,"Endless Night",1967,"EN392","Collins Crime Club",600
+393,"By the Pricking of My Thumbs",1968,"BTPOMT393","Collins Crime Club",940
+394,"Hallowe'en Party",1969,"HPARTY394","Collins Crime Club",380
+395,"Passenger to Frankfurt",1970,"PTF395","Collins Crime Club",520
+396,"Nemesis",1971,"NEM396","Collins Crime Club",760
+397,"The Golden Hour",2024,"TGH397","New Age Publishers",855
+398,"A Sky of Endless Stars",2023,"ASOES398","Starlight Prints",160
+399,"The Silicon Valley Diet",2022,"TSVD399","Techie Books",410
+400,"The Last Detective",2003,"TLDT400","Simon & Schuster",720
+401,"The Last Guardian",2004,"TLG401","Simon & Schuster",880
+402,"The Last Testament",2005,"TLT402","Simon & Schuster",30
+403,"The Last King",2006,"TLK403","Simon & Schuster",123
+404,"The Last Sultan",2007,"TLS404","Simon & Schuster",501
+405,"The Last Empress",2008,"TLE405","Simon & Schuster",982
+406,"The Last Pharaoh",2009,"TLP406","Simon & Schuster",411
+407,"The Last Assassin",2010,"TLA407","Simon & Schuster",178
+408,"The Last Khan",2011,"TLKH408","Simon & Schuster",750
+409,"The Last Czar",2012,"TLCZ409","Simon & Schuster",209
+410,"The Last Pope",2013,"TLPO410","Simon & Schuster",844
+411,"The Last Knight",2014,"TLKT411","Simon & Schuster",562
+412,"The Last Warrior",2015,"TLWR412","Simon & Schuster",330
+413,"The Last Diplomat",2016,"TLDP413","Simon & Schuster",101
+414,"The Last President",2017,"TLPR414","Simon & Schuster",991
+415,"The Last Queen",2018,"TLQ415","Simon & Schuster",714
+416,"The Last Emperor",2019,"TLEM416","Simon & Schuster",523
+417,"The Last General",2020,"TLGN417","Simon & Schuster",288
+418,"The Last Dictator",2021,"TLDI418","Simon & Schuster",96
+419,"The Last Senator",2022,"TLSE419","Simon & Schuster",612
+420,"The Last Governor",2023,"TLGO420","Simon & Schuster",477
+421,"The Lost Symbol",2009,"TLSY421","Doubleday",145
+422,"Inferno",2013,"INFRN422","Doubleday",703
+423,"Origin",2017,"ORIG423","Doubleday",890
+424,"Digital Fortress",1998,"DIF424","St. Martin's Press",222
+425,"Deception Point",2001,"DPNT425","Pocket Books",501
+426,"The Secret",2006,"TSCRT426","Atria Books",317
+427,"The Power",2010,"TPWR427","Atria Books",789
+428,"Hero",2013,"HERO428","Atria Books",123
+429,"The Magic",2012,"TMC429","Atria Books",456
+430,"How The Secret Changed My Life",2017,"HTSCML430","Atria Books",789
+431,"The Greatest Secret",2020,"TGSCRT431","HarperOne",105
+432,"The Greatest Power",2022,"TGPWR432","HarperOne",921
+433,"A Brief History of Time",1988,"ABHOT433","Bantam Books",344
+434,"The Universe in a Nutshell",2001,"TUINN434","Bantam Books",678
+435,"George and the Big Bang",2011,"GATBB435","Simon & Schuster",812
+436,"George and the Blue Moon",2016,"GATBM436","Simon & Schuster",50
+437,"George and the Unbreakable Code",2020,"GATUC437","Simon & Schuster",234
+438,"Black Holes and Baby Universes",1993,"BHABU438","Bantam Books",999
+439,"The Theory of Everything",2002,"TTOE439","Phoenix",147
+440,"God Created the Integers",2005,"GCTI440","Running Press",654
+441,"Reality Is Not What It Seems",2016,"RINWIS441","Riverhead Books",876
+442,"Seven Brief Lessons on Physics",2014,"SBLOP442","Riverhead Books",432
+443,"The Order of Time",2017,"TOOT443","Riverhead Books",210
+444,"Helgoland: The Strange and Beautiful Story of Quantum Mechanics",2021,"HSBSQM444","Riverhead Books",70
+445,"The Book of G",2024,"TBOG445","Riverhead Books",89
+446,"Cosmos",1980,"CMSO446","Random House",321
+447,"Pale Blue Dot",1994,"PBD447","Random House",543
+448,"Contact",1985,"CONT448","Simon & Schuster",987
+449,"Demon-Haunted World",1995,"DHW449","Random House",670
+450,"Billions and Billions",1997,"BAB450","Random House",450
+451,"The Varieties of Scientific Experience",2006,"TVSE451","Penguin Press",22
+452,"The Dragons of Eden",1977,"TDOE452","Random House",777
+453,"Shadow Divers",2004,"SDIV453","Random House",111
+454,"The Last Lion: Winston Spencer Churchill: Visions of Glory, 1874-1932",1983,"TLLVSV454","Little, Brown and Company",350
+455,"The Last Lion: Winston Spencer Churchill: Alone 1932-1940",1988,"TLLWA455","Little, Brown and Company",666
+456,"The Last Lion: Winston Spencer Churchill: Defender of the Realm, 1940-1965",2012,"TLLDR456","Little, Brown and Company",900
+457,"The Rise and Fall of the Third Reich",1960,"TRFOTTR457","Simon & Schuster",10
+458,"A World in Arms",1994,"AWIA458","Oxford University Press",400
+459,"The Storm of War",2010,"TSOW459","William Collins",250
+460,"Guns, Germs, and Steel",1997,"GGS460","W. W. Norton & Company",555
+461,"Collapse: How Societies Choose to Fail or Succeed",2005,"CHSCFS461","Viking Press",888
+462,"The World until Yesterday",2012,"TWUY462","Viking Press",99
+463,"Upheaval: How Nations Cope with Crisis and Change",2019,"UHNCWCC463","Little, Brown and Company",200
+464,"Purity",2015,"PURT464","Farrar, Straus and Giroux",733
+465,"The Corrections",2001,"TCRR465","Farrar, Straus and Giroux",951
+466,"Freedom",2010,"FRDM466","Farrar, Straus and Giroux",77
+467,"Crossroads",2021,"CRDS467","Farrar, Straus and Giroux",621
+468,"White Noise",1985,"WNSE468","Viking Press",944
+469,"Underworld",1997,"UWLD469","Scribner",15
+470,"Libra",1988,"LBRA470","Viking Press",42
+471,"Falling Man",2007,"FMN471","Scribner",811
+472,"Zero K",2016,"ZK472","Scribner",580
+473,"The Silence",2020,"TSLN473","Scribner",71
+474,"The Road to Wigan Pier",1937,"TRTWP474","Victor Gollancz Ltd",230
+475,"Homage to Catalonia",1938,"HTC475","Secker & Warburg",488
+476,"Animal Farm",1945,"ANFM476","Secker & Warburg",915
+477,"A Clockwork Orange",1962,"ACO477","Heinemann",301
+478,"Burgess's Earthly Powers",1980,"BEP478","Simon & Schuster",570
+479,"A Portrait of the Artist as a Young Man",1916,"APOTAA479","B. W. Huebsch",701
+480,"Ulysses",1922,"ULYS480","Sylvia Beach",80
+481,"Finnegans Wake",1939,"FWAK481","Faber and Faber",300
+482,"Dubliners",1914,"DUBL482","Grant Richards",690
+483,"The God Delusion",2006,"TGD483","Bantam Books",95
+484,"The Selfish Gene",1976,"TSG484","Oxford University Press",644
+485,"The Blind Watchmaker",1986,"TBW485","W. W. Norton & Company",121
+486,"Climbing Mount Improbable",1996,"CMI486","W. W. Norton & Company",460
+487,"The Ancestor's Tale",2004,"TAT487","Houghton Mifflin",799
+488,"The Magic of Reality",2011,"TMOR488","Bantam Press",823
+489,"Unweaving the Rainbow",1998,"UTR489","Houghton Mifflin",978
+490,"Outgrowing God",2019,"OGD490","Bantam Press",45
+491,"The Voyage of the Beagle",1839,"TVOTB491","Henry Colburn",199
+492,"On the Origin of Species",1859,"OTOS492","John Murray",33
+493,"The Descent of Man",1871,"TDOM493","John Murray",600
+494,"The Expression of the Emotions in Man and Animals",1872,"TEOTEMA494","John Murray",940
+495,"The Power of Movement in Plants",1880,"TPOMIP495","D. Appleton & Company",380
+496,"The Formation of Vegetable Mould",1881,"TFOVM496","John Murray",520
+497,"Coral Reefs",1842,"CRFS497","Smith, Elder & Co.",760
+498,"Geological Observations on South America",1846,"GOSA498","Smith, Elder & Co.",855
+499,"The Structure and Distribution of Coral Reefs",1842,"TSADOCR499","Smith, Elder & Co.",160
+500,"The Voyage of the Beagle, Abridged",2012,"TVOTBA500","HarperCollins",410
+501,"The Man Who Mistook His Wife for a Hat",1985,"TMWMSWH501","Summit Books",720
+502,"Awakenings",1973,"AWAK502","Doubleday",880
+503,"An Anthropologist on Mars",1995,"AAOM503","Alfred A. Knopf",30
+504,"Seeing Voices",1989,"SV504","University of California Press",123
+505,"A Leg to Stand On",1984,"ALTSO505","Summit Books",501
+506,"Musicophilia",2007,"MPSO506","Alfred A. Knopf",982
+507,"The Island of the Colorblind",1997,"TIOTC507","Alfred A. Knopf",411
+508,"Uncle Tungsten",2001,"UT508","Alfred A. Knopf",178
+509,"The Mind's Eye",2010,"TME509","Alfred A. Knopf",750
+510,"Hallucinations",2012,"HLLC510","Alfred A. Knopf",209
+511,"On the Move",2015,"OTMV511","Alfred A. Knopf",844
+512,"Gratitude",2015,"GRT512","Alfred A. Knopf",562
+513,"The Last Hippie",2016,"TLHIPP513","Alfred A. Knopf",330
+514,"Everything in Its Place",2019,"EIIP514","Alfred A. Knopf",101
+515,"A Suitable Boy",1993,"ASB515","Viking Press",991
+516,"An Equal Music",1999,"AEM516","Viking Press",714
+517,"The Golden Gate",1986,"TGG517","Random House",523
+518,"Two Lives",2005,"TLVS518","HarperCollins",288
+519,"From Heaven Lake",1983,"FHL519","Chatto & Windus",96
+520,"A Study of History",1934,"ASOH520","Oxford University Press",612
+521,"The Western Tradition",1959,"TWT521","Routledge",477
+522,"Mankind and Mother Earth",1976,"MAME522","Oxford University Press",145
+523,"The World and the West",1953,"TWAW523","Oxford University Press",703
+524,"Civilization on Trial",1948,"COT524","Oxford University Press",890
+525,"The Greeks and Their Heritages",1981,"TGATH525","Oxford University Press",222
+526,"The Secret River",2005,"TSR526","Text Publishing",501
+527,"The Lieutenant",2008,"TLTN527","Text Publishing",317
+528,"Sarah Thornhill",2012,"STHL528","Text Publishing",789
+529,"The Idea of Perfection",1999,"TIOFP529","Text Publishing",123
+530,"Searching for the Secret River",2006,"SFTS R530","Text Publishing",456
+531,"The Garden of Stones",2013,"TGOS531","Text Publishing",789
+532,"A Short History of Nearly Everything",2003,"ASHONE532","Broadway Books",105
+533,"Notes from a Small Island",1995,"NFASI533","Doubleday",921
+534,"At Home: A Short History of Private Life",2010,"AHSOPL534","Doubleday",344
+535,"The Mother Tongue",1990,"TMT535","William Morrow",678
+536,"Made in America",1994,"MIA536","William Morrow",812
+537,"Down Under",2000,"DUND537","Doubleday",50
+538,"Neither Here Nor There",1991,"NHNT538","William Morrow",234
+539,"The Life and Times of the Thunderbolt Kid",2006,"TLATOTK539","Doubleday",999
+540,"One Summer: America, 1927",2013,"OSA1927540","Doubleday",147
+541,"The Body: A Guide for Occupants",2019,"TBAGO541","Doubleday",654
+542,"In a Sunburned Country",2000,"IASC542","Broadway Books",876
+543,"Travels in America",2024,"TIA543","Doubleday",432
+544,"The God of Small Things",1997,"TGOS544","Random House",210
+545,"The Ministry of Utmost Happiness",2017,"TMOUH545","Hamish Hamilton",70
+546,"The Broken Earth Trilogy",2024,"TBET546","Orbit Books",89
+547,"The Hundred-Year-Old Man Who Climbed Out the Window and Disappeared",2009,"THYOM547","Piratförlaget",321
+548,"The Girl Who Saved the King of Sweden",2013,"TGWSKOS548","Fourth Estate",543
+549,"Hitman Anders and the Meaning of It All",2015,"HAATMIA549","Fourth Estate",987
+550,"The Accidental Further Adventures of the Hundred-Year-Old Man",2018,"TAFAOTHYOM550","Fourth Estate",670
+551,"The Prophet",1923,"TPH551","Alfred A. Knopf",450
+552,"The Madman",1918,"TMMN552","Alfred A. Knopf",22
+553,"Spirits Rebellious",1908,"SPR553","Alfred A. Knopf",777
+554,"The Earth Gods",1931,"TEG554","Alfred A. Knopf",111
+555,"The Wanderer",1932,"TWDR555","Alfred A. Knopf",350
+556,"The Voice of the Master",1958,"TVOTM556","Alfred A. Knopf",666
+557,"The Broken Wings",1912,"TBW557","Alfred A. Knopf",900
+558,"A Tear and a Smile",1950,"ATAS558","Alfred A. Knopf",10
+559,"The Garden of the Prophet",1933,"TGOTP559","Alfred A. Knopf",400
+560,"Jesus, The Son of Man",1928,"JTSOM560","Alfred A. Knopf",250
+561,"Sand and Foam",1926,"SAF561","Alfred A. Knopf",555
+562,"The Treasury of Kahlil Gibran",1951,"TTKG562","Alfred A. Knopf",888
+563,"The Complete Works of Kahlil Gibran",2008,"TCWOKG563","Alfred A. Knopf",99
+564,"The Essential Kahlil Gibran",2001,"TEKG564","Alfred A. Knopf",200
+565,"The Rubaiyat of Omar Khayyam",1859,"TROOK565","Bernard Quaritch",733
+566,"The Arabian Nights",1704,"TAN566","Antoine Galland",951
+567,"The Decameron",1353,"TDCM567","Giovanni Boccaccio",77
+568,"One Thousand and One Nights",1704,"OTOON568","Antoine Galland",621
+569,"Complete Tales from 1001 Nights",2006,"CTFTON569","Penguin Classics",944
+570,"The Twelve Caesars",121,"TTC570","Suetonius",15
+571,"Histories",109,"HSTO571","Tacitus",42
+572,"The Peloponnesian War",431,"TPW572","Thucydides",811
+573,"The Gallic War",58,"TGW573","Julius Caesar",580
+574,"The Republic",380,"TRPB574","Plato",71
+575,"Meditations",180,"MEDT575","Marcus Aurelius",230
+576,"Ethics",350,"ETHC576","Aristotle",488
+577,"The Prince",1532,"TPRN577","Niccolò Machiavelli",915
+578,"Leviathan",1651,"LEVT578","Thomas Hobbes",301
+579,"Second Treatise of Government",1689,"STOG579","John Locke",570
+580,"The Social Contract",1762,"TSC580","Jean-Jacques Rousseau",701
+581,"The Wealth of Nations",1776,"TWON581","Adam Smith",80
+582,"The Federalist Papers",1788,"TFP582","Alexander Hamilton, James Madison, John Jay",300
+583,"Democracy in America",1835,"DIA583","Alexis de Tocqueville",690
+584,"On Liberty",1859,"OL584","John Stuart Mill",95
+585,"Das Kapital",1867,"DK585","Karl Marx",644
+586,"Beyond Good and Evil",1886,"BGAE586","Friedrich Nietzsche",121
+587,"The Protestant Ethic and the Spirit of Capitalism",1905,"TPEAT SOC587","Max Weber",460
+588,"The Structure of Scientific Revolutions",1962,"TSOSR588","Thomas S. Kuhn",799
+589,"A Theory of Justice",1971,"ATOJ589","John Rawls",823
+590,"Orientalism",1978,"ORNT590","Edward Said",978
+591,"The End of History and the Last Man",1992,"TEOHATLM591","Francis Fukuyama",45
+592,"A People's History of the United States",1980,"APHOTUS592","Howard Zinn",199
+593,"Guns, Germs, and Steel, Abridged",2012,"GGASA593","W. W. Norton & Company",33
+594,"Thinking, Fast and Slow",2011,"TFAS594","Farrar, Straus and Giroux",600
+595,"Predictably Irrational",2008,"PI595","HarperCollins",940
+596,"Nudge",2008,"NDG596","Yale University Press",380
+597,"Misbehaving",2015,"MBHV597","W. W. Norton & Company",520
+598,"The Undoing Project",2016,"TUP598","W. W. Norton & Company",760
+599,"Noise: A Flaw in Human Judgment",2021,"NFHIJ599","Little, Brown and Company",855
+600,"The Tipping Point",2000,"TTP600","Little, Brown and Company",160
+601,"Blink: The Power of Thinking Without Thinking",2005,"BPTWT601","Little, Brown and Company",410
+602,"Outliers: The Story of Success",2008,"OTSS602","Little, Brown and Company",720
+603,"What the Dog Saw",2009,"WTD603","Little, Brown and Company",880
+604,"David and Goliath",2013,"DAG604","Little, Brown and Company",30
+605,"Talking to Strangers",2019,"TTS605","Little, Brown and Company",123
+606,"The Bomber Mafia",2021,"TBM606","Little, Brown and Company",501
+607,"The Joy of Cooking",1931,"TJOC607","Bobbs-Merrill Company",982
+608,"Mastering the Art of French Cooking",1961,"MTAOFC608","Alfred A. Knopf",411
+609,"The Alice B. Toklas Cook Book",1954,"TABTCB609","Harper & Brothers",178
+610,"The Escoffier Cook Book",1941,"TEC B610","Crown Publishers",750
+611,"Larousse Gastronomique",1938,"LG611","Éditions Larousse",209
+612,"On Food and Cooking",1984,"OFAC612","Charles Scribner's Sons",844
+613,"The Art of Simple Food",2007,"TAOSF613","Clarkson Potter",562
+614,"Plenty",2010,"PLNT614","Chronicle Books",330
+615,"Salt, Fat, Acid, Heat",2017,"SFAH615","Simon & Schuster",101
+616,"Dessert Person",2020,"DP616","Clarkson Potter",991
+617,"Pieometry",2020,"PMT617","Clarkson Potter",714
+618,"The Baker's Companion",2003,"TBC618","William Morrow",523
+619,"BraveTart: Iconic American Desserts",2017,"BTIA D619","W. W. Norton & Company",288
+620,"Flour Water Salt Yeast",2012,"FWSY620","Ten Speed Press",96
+621,"The Food Lab: Better Home Cooking Through Science",2015,"TFLBHCTS621","W. W. Norton & Company",612
+622,"How to Cook Everything",1998,"HTCE622","John Wiley & Sons",477
+623,"Ruhlman's Twenty",2011,"RT623","Chronicle Books",145
+624,"Ratio: The Simple Codes Behind the Craft of Everyday Cooking",2009,"RATIO624","Scribner",703
+625,"The Wok: Recipes and Techniques",2022,"TWRAT625","W. W. Norton & Company",890
+626,"Japanese Home Cooking",2019,"JHC626","W. W. Norton & Company",222
+627,"Indian-ish",2019,"IND627","Houghton Mifflin Harcourt",501
+628,"Ottolenghi Simple",2018,"OSMPL628","Ten Speed Press",317
+629,"Jerusalem",2012,"JRSLM629","Ten Speed Press",789
+630,"Plenty More",2014,"PLNTM630","Ten Speed Press",123
+631,"Sweet",2017,"SWT631","Ten Speed Press",456
+632,"Taste: My Life Through Food",2021,"TMLTF632","Simon & Schuster",789
+633,"Kitchen Confidential",2000,"KC633","Bloomsbury Publishing",105
+634,"Medium Raw: A Bloody Valentine to the World of Food and the People Who Cook",2010,"MRBVTOTWOFATPW C634","Ecco",921
+635,"Anthony Bourdain's Les Halles Cookbook",2004,"ABLH C635","Bloomsbury Publishing",344
+636,"A Cook's Tour",2001,"ACT636","Bloomsbury Publishing",678
+637,"No Reservations",2007,"NRV637","Bloomsbury Publishing",812
+638,"The Nasty Bits",2006,"TNB638","Bloomsbury Publishing",50
+639,"Typhoon Fury",2024,"TFURY639","Global Publishing",234
+725,"The Girl in the Spider's Web",2015,"TGITS W725","Alfred A. Knopf",703
+640,"The Soul of a New Machine",1981,"TSOANM640","Atlantic-Little, Brown",999
+641,"The Second Self: Computers and the Human Spirit",1984,"TSSATHS641","Simon & Schuster",147
+642,"Life on the Screen: Identity in the Age of the Internet",1995,"LOTS642","Simon & Schuster",654
+643,"Alone Together: Why We Expect More from Technology and Less from Each Other",2011,"ATWWEMFTALFEO643","Basic Books",876
+644,"Reclaiming Conversation: The Power of Talk in a Digital Age",2015,"RCPOTIDA644","Basic Books",432
+645,"The Empathy Diaries: A Memoir",2021,"TEDAM645","Penguin Press",210
+646,"Enlightenment Now: The Case for Reason, Science, Humanism, and Progress",2018,"ENTCF RSHAP646","Viking",70
+647,"The Better Angels of Our Nature: Why Violence Has Declined",2011,"TBAOONWVD647","Viking",89
+648,"How the Mind Works",1997,"HTMW648","W. W. Norton & Company",321
+649,"The Blank Slate: The Modern Denial of Human Nature",2002,"TBS:TMDO H N649","Viking",543
+650,"The Sense of Style: The Thinking Person's Guide to Writing in the 21st Century",2014,"TSOSTPGTWHIT21C650","Viking",987
+651,"Rationality: What It Is, Why It Seems Scarce, Why It Matters",2021,"RWIISSWIM651","Viking",670
+652,"Writings on the Wall: Social Media, the First Two Thousand Years",2016,"WOTWSMTFTY652","W. W. Norton & Company",450
+653,"Ten Arguments for Deleting Your Social Media Accounts Right Now",2018,"TAF DYSMA R N653","Henry Holt and Company",22
+654,"You Are Not a Gadget: A Manifesto",2010,"YANAGAM654","Alfred A. Knopf",777
+655,"Dawn of the Dead",1978,"DOTD655","George A. Romero",111
+656,"Night of the Living Dead",1968,"NOTLD656","George A. Romero",350
+657,"The Andromeda Strain",1969,"TAS657","Alfred A. Knopf",666
+658,"The Terminal Man",1972,"TTM658","Alfred A. Knopf",900
+659,"The Great Train Robbery",1975,"TGTR659","Alfred A. Knopf",10
+660,"Eaters of the Dead",1976,"EOTD660","Alfred A. Knopf",400
+661,"Sphere",1987,"SPHRE661","Alfred A. Knopf",250
+662,"Jurassic Park",1990,"JP662","Alfred A. Knopf",555
+663,"The Lost World",1995,"TLW663","Alfred A. Knopf",888
+664,"Timeline",1999,"TML664","Alfred A. Knopf",99
+665,"Prey",2002,"PREY665","HarperCollins",200
+666,"State of Fear",2004,"SOF666","HarperCollins",733
+667,"Next",2006,"NEXT667","HarperCollins",951
+668,"Pirate Latitudes",2009,"PLTDS668","HarperCollins",77
+669,"Micro",2011,"MICR669","HarperCollins",621
+670,"A Case of Need",1968,"A C O N670","New American Library",944
+671,"Fatal Jeopardy",2024,"FJEOP671","HarperCollins",15
+672,"A Brief History of the Vikings",2020,"ABHOTV672","Hachette UK",42
+673,"The Anglo-Saxons: A History of the Beginnings of England",2011,"TAS: A H O T B O E673","Penguin Books",811
+674,"The Age of the Vikings",1964,"TAOTV674","G. P. Putnam's Sons",580
+675,"Norse Mythology",2017,"NMTH675","W. W. Norton & Company",71
+676,"Neverwhere",1996,"NWHR676","Avon Books",230
+677,"Stardust",1999,"SDST677","Avon Books",488
+678,"American Gods",2001,"AGOD678","William Morrow",915
+679,"Coraline",2002,"CORL679","HarperCollins",301
+680,"Anansi Boys",2005,"ABYS680","William Morrow",570
+681,"The Graveyard Book",2008,"TGB681","HarperCollins",701
+682,"Good Omens",1990,"GOMN682","Victor Gollancz Ltd",80
+683,"Ocean at the End of the Lane",2013,"OATOTL683","William Morrow",300
+684,"The Sleeper and the Spindle",2014,"TSATS684","Bloomsbury Childrens",690
+685,"The View from the Cheap Seats",2016,"TVFTCS685","William Morrow",95
+686,"Smoke and Mirrors",1997,"SAM686","Avon Books",644
+687,"Fragile Things",2006,"FGT687","William Morrow",121
+688,"M is for Magic",2007,"MISM688","HarperCollins",460
+689,"Odd and the Frost Giants",2009,"OATFG689","Bloomsbury Childrens",799
+690,"Fortunately, the Milk",2013,"FTM690","HarperCollins",823
+691,"Trigger Warning",2015,"TW691","William Morrow",978
+692,"The Case of the Missing Servant",2009,"TCOTMS692","Quercus Publishing",45
+693,"The Baby in the Bathwater",2010,"TBITB693","Quercus Publishing",199
+694,"The Deadly Sins of Madame Blanc",2011,"TDSOMB694","Quercus Publishing",33
+695,"The Widows of Malabar Hill",2017,"TWOMH695","Soho Press",600
+696,"The Satapur Moonstone",2018,"TSM696","Soho Press",940
+697,"The Bombay Prince",2021,"TBP697","Soho Press",380
+698,"The Last Howard",2024,"TLH698","Historical Fiction Ltd",520
+699,"The Secret Keeper",2012,"TSK699","Atria Books",760
+700,"The Lake House",2015,"TLH700","Atria Books",855
+701,"The Lying Game",2017,"TLG701","G.P. Putnam's Sons",160
+702,"The Last Anniversary",2006,"TLA702","G.P. Putnam's Sons",410
+703,"What Alice Forgot",2010,"WAF703","G.P. Putnam's Sons",720
+704,"Truly Madly Guilty",2016,"TMG704","G.P. Putnam's Sons",880
+705,"Nine Perfect Strangers",2018,"NPS705","G.P. Putnam's Sons",30
+706,"The Husband's Secret",2013,"THS706","G.P. Putnam's Sons",123
+707,"The Hypnotist",2009,"THYPT707","Alfred A. Knopf",501
+708,"The Nightmare",2012,"TNMGH708","Alfred A. Knopf",982
+709,"The Fire Witness",2011,"TFW709","Alfred A. Knopf",411
+710,"The Sandman",2009,"TSNDM710","Alfred A. Knopf",178
+711,"Stalker",2014,"STALKR711","Alfred A. Knopf",750
+712,"The Hunter's Prey",2024,"THP712","Viking Press",209
+713,"The Silent Girls",2014,"TSG713","Grand Central Publishing",844
+714,"The Wicked Girls",2015,"TWG714","Grand Central Publishing",562
+715,"The Drifter",2016,"TDFT715","Grand Central Publishing",330
+716,"The Vanishing",2017,"TVNSG716","Grand Central Publishing",101
+717,"The Reckoning",2018,"TRCK717","Grand Central Publishing",991
+718,"The Bitterroots",2019,"TBTTS718","Grand Central Publishing",714
+719,"The Deepest Roots",2020,"TDRTS719","Grand Central Publishing",523
+720,"The Devil's Hand",2021,"TDHND720","Grand Central Publishing",288
+721,"The Last Hunt",2022,"TLHNT721","Grand Central Publishing",96
+722,"The Shadow Killer",2023,"TSKLR722","Grand Central Publishing",612
+723,"The River Wild",2024,"TRW723","Grand Central Publishing",477
+724,"The Girl Who Kicked the Hornet's Nest",2007,"TGKTH724","Norstedts Förlag",145
+726,"The Girl Who Takes an Eye for an Eye",2017,"TGWTA EFAE726","Alfred A. Knopf",890
+727,"The Girl Who Lived Twice",2019,"TGWLT727","Alfred A. Knopf",222
+728,"The Girl Who Died",2022,"TGW D728","Alfred A. Knopf",501
+729,"The Girl with the Iron Fist",2024,"TGW TIF729","Alfred A. Knopf",317
+730,"The Last Kingdom",1985,"TLK730","William Collins",789
+731,"The Pale Horseman",1987,"TPH731","William Collins",123
+732,"The Lords of the North",1989,"TLOTN732","William Collins",456
+733,"Sword Song",1990,"SSNG733","William Collins",789
+734,"The Burning Land",1991,"TBL734","William Collins",105
+735,"Death of Kings",1992,"DOK735","William Collins",921
+736,"The Pagan Lord",1993,"TPL736","HarperCollins",344
+737,"The Empty Throne",1994,"TET737","HarperCollins",678
+738,"Warriors of the Storm",1995,"WOTS738","HarperCollins",812
+739,"The Flame Bearer",1996,"TFB739","HarperCollins",50
+740,"War of the Wolf",1997,"WOTW740","HarperCollins",234
+741,"Sword of Kings",1998,"SOK741","HarperCollins",999
+742,"War Lord",1999,"WLD742","HarperCollins",147
+743,"Uhtred's Story",2024,"USTY743","HarperCollins",654
+744,"The Warlord Chronicles: The Winter King",1995,"TWKTW K744","Penguin Books",876
+745,"Enemy of God",1996,"EOG745","Penguin Books",432
+746,"Excalibur: A Novel of Arthur",1997,"EAN OA746","Penguin Books",210
+747,"Sharpe's Tiger",1997,"STGR747","HarperCollins",70
+748,"Sharpe's Triumph",1998,"STRP748","HarperCollins",89
+749,"Sharpe's Fortress",1999,"SFTS749","HarperCollins",321
+750,"Sharpe's Trafalgar",2000,"STRLG750","HarperCollins",543
+751,"Sharpe's Prey",2001,"SPRY751","HarperCollins",987
+752,"Sharpe's Rifles",1988,"SRFL752","HarperCollins",670
+753,"Sharpe's Eagle",1981,"SEGL753","HarperCollins",450
+754,"Sharpe's Gold",1981,"SGLD754","HarperCollins",22
+755,"Sharpe's Escape",2004,"SESC755","HarperCollins",777
+756,"Sharpe's Fury",2006,"SFURY756","HarperCollins",111
+757,"Sharpe's Battle",1995,"SBTL757","HarperCollins",350
+758,"Sharpe's Company",1994,"SCMP758","HarperCollins",666
+759,"Sharpe's Sword",1991,"SSWRD759","HarperCollins",900
+760,"Sharpe's Regiment",1986,"SRGM760","HarperCollins",10
+761,"Sharpe's Waterloo",1990,"SWTR761","HarperCollins",400
+762,"Sharpe's Devil",1992,"SDVL762","HarperCollins",250
+763,"Sharpe's Havoc",2003,"SHVC763","HarperCollins",555
+764,"Sharpe's Assassin",2021,"SASS764","HarperCollins",888
+765,"The Last Sentinel",2024,"TLSNT765","Warfare Books",99
+766,"The Golem and the Jinni",2013,"TGATJ766","HarperCollins",200
+767,"The Hidden Palace",2020,"THP767","HarperCollins",733
+768,"The Bear and the Nightingale",2017,"TBATN768","Del Rey",951
+769,"The Girl in the Tower",2018,"TGITT769","Del Rey",77
+770,"The Winter of the Witch",2019,"TWOTW770","Del Rey",621
+771,"The House in the Cerulean Sea",2020,"THITCS771","Tor Books",944
+772,"Under the Whispering Door",2021,"UTWD772","Tor Books",15
+773,"In the Lives of Puppets",2023,"ITLOP773","Tor Books",42
+774,"Legends & Lattes",2022,"LAL774","Tor Books",811
+775,"Bookshops & Bonedust",2023,"BAB775","Tor Books",580
+776,"Before the Coffee Gets Cold",2015,"BTCGC776","Picador",71
+777,"Tales from the Cafe",2018,"TFTC777","Picador",230
+778,"Before Your Memory Fades",2020,"BYMF778","Picador",488
+779,"Before We Say Goodbye",2024,"BWSG779","Picador",915
+780,"A Nearly Normal Family",2018,"ANNF780","Macmillan",301
+781,"The Unlikely Pilgrimage of Harold Fry",2012,"TUPHF781","Doubleday",570
+782,"The Love Song of Miss Queenie Hennessy",2014,"TL S O MQH782","Doubleday",701
+783,"Maureen Fry and the Angel of the North",2020,"MFATOTN783","Doubleday",80
+784,"Major Pettigrew's Last Stand",2010,"MPLS784","Random House",300
+785,"The Last Thing He Told Me",2021,"TLHTM785","Simon & Schuster",690
+786,"Hello, Transcriber",2021,"HT786","G.P. Putnam's Sons",95
+787,"The Christie Affair",2022,"TCA787","St. Martin's Press",644
+788,"The Plot",2021,"TPLT788","Atria Books",121
+789,"The Guest",2023,"TGUEST789","Atria Books",460
+790,"The Midnight Hour",2024,"TMH790","Atria Books",799
+791,"The Silent House",2022,"TSH791","HarperCollins",823
+792,"The Lost Man",2018,"TLM792","Macmillan",978
+793,"The Dry",2016,"TDRY793","Macmillan",45
+794,"Force of Nature",2017,"FON794","Macmillan",199
+795,"Exile",2020,"EXL795","Flatiron Books",33
+796,"The Survivors",2020,"TSVRS796","Macmillan",600
+797,"Nine Lives",2022,"NLVS797","Flatiron Books",940
+798,"The Way of Kings",2010,"TWOK798","Tor Books",380
+799,"Words of Radiance",2014,"WOR799","Tor Books",520
+800,"Oathbringer",2017,"OBRNG800","Tor Books",760
+801,"Rhythm of War",2020,"ROW801","Tor Books",855
+802,"The Final Empire",2006,"TFE802","Tor Books",160
+803,"The Well of Ascension",2007,"TWA803","Tor Books",410
+804,"The Hero of Ages",2008,"THOA804","Tor Books",720
+805,"The Alloy of Law",2011,"TAOL805","Tor Books",880
+806,"Shadows of Self",2015,"SOS806","Tor Books",30
+807,"Bands of Mourning",2016,"BOM807","Tor Books",123
+808,"The Lost Metal",2022,"TLM808","Tor Books",501
+809,"Warbreaker",2009,"WBRKR809","Tor Books",982
+810,"Elantris",2005,"ELAN810","Tor Books",411
+811,"Tress of the Emerald Sea",2023,"TTOES811","Dragonsteel Entertainment",178
+812,"Yumi and the Nightmare Painter",2023,"YATNP812","Dragonsteel Entertainment",750
+813,"The Frugal Wizard's Handbook for Surviving Medieval England",2023,"TFWHFSME813","Dragonsteel Entertainment",209
+814,"Cytonic",2021,"CYTN814","Delacorte Press",844
+815,"Starsight",2019,"SST815","Delacorte Press",562
+816,"Skyward",2018,"SKYWD816","Delacorte Press",330
+817,"The Sunlit Man",2023,"TSM817","Dragonsteel Entertainment",101
+818,"White Sand, Volume 1",2016,"WSV1818","Dynamite Entertainment",991
+819,"White Sand, Volume 2",2018,"WSV2819","Dynamite Entertainment",714
+820,"White Sand, Volume 3",2019,"WSV3820","Dynamite Entertainment",523
+821,"The Last Sun",2018,"TLS821","Tor Books",288
+822,"The Last Stag",2024,"TLSG822","Fiction Press",96
+823,"The Black Coast",2020,"TBC823","Tor Books",612
+824,"The Voyage of the Basilisk",2021,"TVOTB824","Tor Books",477
+825,"The Last True King",2024,"TLTK825","Tor Books",145
+826,"The Sword of Kaigen",2019,"TSOK826","M. L. Wang",703
+827,"Scythe",2016,"SCTH827","Simon & Schuster",890
+828,"Thunderhead",2018,"THD828","Simon & Schuster",222
+829,"The Toll",2019,"TTLL829","Simon & Schuster",501
+830,"Unwind",2007,"UNWD830","Simon & Schuster",317
+831,"Slammed",2011,"SLMMD831","Atria Books",789
+832,"Point of Retreat",2012,"POR832","Atria Books",123
+833,"This Girl",2013,"TGR833","Atria Books",456
+834,"Hopeless",2012,"HPLS834","Atria Books",789
+835,"Losing Hope",2013,"LHPE835","Atria Books",105
+836,"Finding Cinderella",2013,"FCND836","Atria Books",921
+837,"Finding Perfect",2019,"FPRFT837","Atria Books",344
+838,"All Your Perfects",2018,"AYPS838","Atria Books",678
+839,"Regretting You",2019,"RYOU839","Atria Books",812
+840,"Layla",2020,"LYLA840","Montlake",50
+841,"Reminders of Him",2022,"ROH841","Atria Books",234
+842,"It Starts with Us",2022,"ISWU842","Atria Books",999
+843,"Ugly Love",2014,"ULVE843","Atria Books",147
+844,"Confess",2015,"CNFS844","Atria Books",654
+845,"November 9",2015,"NV9845","Atria Books",876
+846,"Too Late",2016,"TLTE846","CreateSpace",432
+847,"Without Merit",2017,"WMER847","Atria Books",210
+848,"Maybe Someday",2014,"MSD848","Atria Books",70
+849,"Maybe Not",2014,"MNT849","Atria Books",89
+850,"The Kiss Thief",2018,"TKTHF850","L. J. Shen",321
+851,"Vicious",2016,"VCS851","Hachette Books",543
+852,"Ruckus",2017,"RCKS852","Hachette Books",987
+853,"Sinners of Saint",2016,"SOS853","Hachette Books",670
+854,"Scandalous",2017,"SCDL854","Hachette Books",450
+855,"The Hunter",2019,"THTR855","Hachette Books",22
+856,"Sparrow",2016,"SPAR856","Createspace",777
+857,"Punk 57",2016,"PNK57857","Createspace",111
+858,"Broken Knight",2019,"BKN858","Hachette Books",350
+859,"King of Wrath",2023,"KOWR859","Bloom Books",666
+860,"Twisted Love",2021,"TWLV860","Ana Huang",900
+861,"Twisted Games",2021,"TWG M861","Ana Huang",10
+862,"Twisted Hate",2022,"TWH862","Ana Huang",400
+863,"Twisted Lies",2022,"TWL863","Ana Huang",250
+864,"The Inheritance Games",2020,"TIG864","Little, Brown Books for Young Readers",555
+865,"The Hawthorne Legacy",2021,"THL865","Little, Brown Books for Young Readers",888
+866,"The Final Gambit",2022,"TFG866","Little, Brown Books for Young Readers",99
+867,"A Good Girl's Guide to Murder",2019,"AGGGTM867","Electric Monkey",200
+868,"Good Girl, Bad Blood",2020,"GGBB868","Electric Monkey",733
+869,"As Good As Dead",2021,"AGAD869","Electric Monkey",951
+870,"Kill Joy",2022,"KJY870","Electric Monkey",77
+871,"Five Total Strangers",2020,"FTS871","Delacorte Press",621
+872,"The Girls I've Been",2021,"TGIB872","Amulet Books",944
+873,"You've Reached Sam",2021,"YRS873","Simon & Schuster Books for Young Readers",15
+874,"A Court of Thorns and Roses",2015,"ACOTR874","Bloomsbury Publishing",42
+875,"A Court of Mist and Fury",2016,"ACOMF875","Bloomsbury Publishing",811
+876,"A Court of Wings and Ruin",2017,"ACOWAR876","Bloomsbury Publishing",580
+877,"A Court of Frost and Starlight",2018,"ACOFAS877","Bloomsbury Publishing",71
+878,"A Court of Silver Flames",2021,"ACOS F878","Bloomsbury Publishing",230
+879,"Crescent City: House of Earth and Blood",2020,"CCHOEA B879","Bloomsbury Publishing",488
+880,"Crescent City: House of Sky and Breath",2022,"CCHOSAB880","Bloomsbury Publishing",915
+881,"Crescent City: House of Flame and Shadow",2024,"CCHOFAS881","Bloomsbury Publishing",301
+882,"Throne of Glass",2012,"TOGL882","Bloomsbury Publishing",570
+883,"Crown of Midnight",2013,"COM883","Bloomsbury Publishing",701
+884,"Heir of Fire",2014,"HOF884","Bloomsbury Publishing",80
+885,"Queen of Shadows",2015,"QOS885","Bloomsbury Publishing",300
+886,"Empire of Storms",2016,"EOS886","Bloomsbury Publishing",690
+887,"Tower of Dawn",2017,"TOD887","Bloomsbury Publishing",95
+888,"Kingdom of Ash",2018,"KOA888","Bloomsbury Publishing",644
+889,"The Assassin's Blade",2014,"TAB889","Bloomsbury Publishing",121
+890,"From Blood and Ash",2020,"FBAA890","Blue Box Press",460
+891,"A Kingdom of Flesh and Fire",2020,"AKOFF AF891","Blue Box Press",799
+892,"The Crown of Gilded Bones",2021,"TCOGB892","Blue Box Press",823
+893,"The War of Two Queens",2022,"TWOT Q893","Blue Box Press",978
+894,"A Soul of Ash and Blood",2023,"ASO A B894","Blue Box Press",45
+895,"Light in the Flames",2024,"LITF895","Blue Box Press",199
+896,"Daimon",2021,"DMON896","Blue Box Press",33
+897,"Obsidian",2014,"OBSDN897","Entangled: Teen",600
+898,"Onyx",2014,"ONYX898","Entangled: Teen",940
+899,"Opal",2014,"OPAL899","Entangled: Teen",380
+900,"Origin",2014,"ORGN900","Entangled: Teen",520
+901,"Opposition",2014,"OPSTN901","Entangled: Teen",760
+902,"Shadows",2015,"SHWS902","Entangled: Teen",855
+903,"The Darkest Star",2018,"TDS903","Tor Teen",160
+904,"The Burning Shadow",2019,"TBS904","Tor Teen",410
+905,"The Brightest Night",2020,"TBN905","Tor Teen",720
+906,"The Fiercest Heart",2021,"TFH906","Tor Teen",880
+907,"The Last Shadow",2022,"TLS907","Tor Teen",30
+908,"From Darkness to Light",2024,"FDTL908","Tor Teen",123
+909,"The Last Star",2016,"TLST909","G.P. Putnam's Sons Books for Young Readers",501
+910,"The Infinite Sea",2014,"TIS910","G.P. Putnam's Sons Books for Young Readers",982
+911,"The 5th Wave",2013,"T5W911","G.P. Putnam's Sons Books for Young Readers",411
+912,"Shatter Me",2011,"SM912","HarperCollins",178
+913,"Unravel Me",2013,"UM913","HarperCollins",750
+914,"Ignite Me",2014,"IM914","HarperCollins",209
+915,"Restore Me",2018,"RM915","HarperCollins",844
+916,"Defy Me",2019,"DM916","HarperCollins",562
+917,"Imagine Me",2020,"IMM917","HarperCollins",330
+918,"Believe Me",2021,"BM918","HarperCollins",101
+919,"Shadow Me",2019,"SH M919","HarperCollins",991
+920,"Reveal Me",2020,"RVM920","HarperCollins",714
+921,"Fear Me",2021,"FM921","HarperCollins",523
+922,"Find Me",2022,"FDM922","HarperCollins",288
+923,"The Silent One",2024,"TSO923","HarperCollins",96
+924,"A Dark and Stormy Night",2023,"TDA SN924","Suspense Books",612
+925,"The Cruelest Thing",2022,"TCT925","Suspense Books",477
+926,"The Bone Season",2013,"TBSN926","Bloomsbury Publishing",145
+927,"The Mime Order",2015,"TMO927","Bloomsbury Publishing",703
+928,"The Song Rising",2017,"TSR928","Bloomsbury Publishing",890
+929,"The Mask Falling",2021,"TMF929","Bloomsbury Publishing",222
+930,"The Pale Dreamer",2024,"TPD930","Bloomsbury Publishing",501
+931,"Red Queen",2015,"RQN931","HarperTeen",317
+932,"Glass Sword",2016,"GSRD932","HarperTeen",789
+933,"King's Cage",2017,"KCGE933","HarperTeen",123
+934,"War Storm",2018,"WST M934","HarperTeen",456
+935,"Broken Throne",2019,"BKTN935","HarperTeen",789
+936,"The Final Book",2024,"TFB936","HarperTeen",105
+937,"The Serpent and the Wings of Night",2022,"TSATWON937","Sourcebooks Casablanca",921
+938,"The Ashes and the Star-Cursed King",2023,"TAATSCK938","Sourcebooks Casablanca",344
+939,"The Night King",2024,"TNK939","Sourcebooks Casablanca",678
+940,"Fourth Wing",2023,"F WNG940","Red Tower Books",812
+941,"Iron Flame",2023,"IFL941","Red Tower Books",50
+942,"The Last Dragon Rider",2024,"TLDR942","Red Tower Books",234
+943,"Zodiac Academy: The Final Fight",2024,"ZATFF943","Valentina Editions",999
+944,"Throne of the Fallen",2023,"TOTF944","Entangled: Amara",147
+945,"City of Bones",2007,"COB945","Simon & Schuster",654
+946,"City of Ashes",2008,"COA946","Simon & Schuster",876
+947,"City of Glass",2009,"COG947","Simon & Schuster",432
+948,"City of Fallen Angels",2011,"COFA948","Simon & Schuster",210
+949,"City of Lost Souls",2012,"COLS949","Simon & Schuster",70
+950,"City of Heavenly Fire",2014,"COHF950","Simon & Schuster",89
+951,"Clockwork Angel",2010,"CWA951","Simon & Schuster",321
+952,"Clockwork Prince",2011,"CWP952","Simon & Schuster",543
+953,"Clockwork Princess",2013,"CWPS953","Simon & Schuster",987
+954,"Lady Midnight",2016,"LM954","Simon & Schuster",670
+955,"Lord of Shadows",2017,"LOS955","Simon & Schuster",450
+956,"Queen of Air and Darkness",2018,"QOAAD956","Simon & Schuster",22
+957,"Chain of Gold",2020,"COG957","Simon & Schuster",777
+958,"Chain of Iron",2021,"COI958","Simon & Schuster",111
+959,"Chain of Thorns",2023,"COT959","Simon & Schuster",350
+960,"The Wicked Ones",2024,"TWO960","Simon & Schuster",666
+961,"The Last Hours",2024,"TLH961","Simon & Schuster",900
+962,"What the Wind Knows",2019,"WTWK962","Lake Union Publishing",10
+963,"The Last Time I Saw Paris",2020,"TLIS P963","Lake Union Publishing",400
+964,"The Dressmaker's Gift",2020,"TDG964","Lake Union Publishing",250
+965,"The Moonlight School",2021,"TMS965","Lake Union Publishing",555
+966,"The Last Dance of the Debutante",2021,"TLDOD966","Lake Union Publishing",888
+967,"The Star-Crossed Sisters of Tuscany",2021,"TSC SOT967","Lake Union Publishing",99
+968,"The Woman in the Photo",2024,"TWITP968","Lake Union Publishing",200
+969,"The Last Letter",2019,"TLL969","Lake Union Publishing",733
+970,"The Missing Piece",2020,"TMP970","Lake Union Publishing",951
+971,"The Love of My Life",2022,"TLOM L971","St. Martin's Press",77
+972,"One True Loves",2016,"OTL972","Atria Books",621
+973,"Maybe in Another Life",2015,"MIAL973","Atria Books",944
+974,"The Seven Husbands of Evelyn Hugo (Graphic Novel)",2024,"T7HEHGN974","Atria Books",15
+975,"Evidence of the Affair",2018,"EOTA975","Gallery Books",42
+976,"The Unhoneymooners",2019,"TUH976","Gallery Books",811
+977,"Twice in a Blue Moon",2019,"TIB M977","Gallery Books",580
+978,"The Soulmate Equation",2021,"TSE978","Gallery Books",71
+979,"Love and Other Words",2018,"LAOW979","Atria Books",230
+980,"In Five Years",2020,"IFY980","Atria Books",488
+981,"The Last Ticket",2024,"TLT981","Atria Books",915
+982,"The Last Flight",2020,"TLF982","Mira Books",301
+983,"The Swap",2020,"TSWP983","Mira Books",570
+984,"The Guest List",2020,"TGL984","William Morrow",701
+985,"The Paris Apartment",2022,"TPA985","William Morrow",80
+986,"The Only Woman in the Room",2019,"TOWITR986","William Morrow",300
+987,"The Last Party",2024,"TLPT987","William Morrow",690
+988,"The Silent Guest",2023,"TSGST988","William Morrow",95
+989,"The Final Girl Support Group",2021,"TFGSG989","G.P. Putnam's Sons",644
+990,"My Best Friend's Exorcism",2016,"MBFE990","Quirk Books",121
+991,"The Southern Book Club's Guide to Slaying Vampires",2020,"TSBCGTSV991","Quirk Books",460
+992,"Horrorstör",2014,"HRST R992","Quirk Books",799
+993,"We Sold Our Souls",2018,"WSOS993","Quirk Books",823
+994,"The Last Days of Jack Sparks",2016,"TLDOJS994","Quirk Books",978
+995,"The Final Book of the Series",2024,"TFBOTS995","Quirk Books",45
+996,"Killers of the Flower Moon",2017,"KOTFM996","Doubleday",199
+997,"The Wager: A Tale of Shipwreck, Mutiny and Murder",2023,"TWATOSMAM997","Doubleday",33
+998,"The Lost City of Z",2009,"TLCZ998","Doubleday",600
+999,"River of Doubt: Theodore Roosevelt's Darkest Journey",2005,"RODTDJ999","Doubleday",940
+1000,"In the Garden of Beasts",2011,"ITGOB1000","Crown Publishing Group",380
